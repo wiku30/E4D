@@ -6,6 +6,9 @@
 
 # E4D · Economics for Decentralization
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSES/LicenseRef-MITNC-1.0.txt)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSES/LicenseRef-MITNC-1.1.txt)
+
 *蕊 · A reading list*
 
 I started E4D because I wanted to step back, for a while, from the question of where to apply decentralization and take the time to think about decentralization itself.
