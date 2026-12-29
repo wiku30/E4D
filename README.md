@@ -131,3 +131,7 @@ If you’d like to give a seminar (online or in person), discuss the SoK or work
 
 *For those who come after*<br>
 *Pour ceux qui viendront après*
+
+---
+
+**[License](LICENSE)** · The original selection, arrangement and commentary in this reading list are subject to both [MITNC-1.0 (No Claude)](LICENSES/LicenseRef-MITNC-1.0.txt) **and** [MITNC-1.1 (No Capture)](LICENSES/LicenseRef-MITNC-1.1.txt). The linked papers remain subject to their own terms.
