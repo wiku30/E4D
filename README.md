@@ -8,6 +8,7 @@
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSES/LicenseRef-MITNC-1.0.txt)
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSES/LicenseRef-MITNC-1.1.txt)
+[![License: Enchanté](https://img.shields.io/badge/License-Enchant%C3%A9-red.svg)](LICENSES/LicenseRef-Enchante.txt)
 
 *蕊 · A reading list*
 
@@ -137,4 +138,4 @@ If you’d like to give a seminar (online or in person), discuss the SoK or work
 
 ---
 
-**[License](LICENSE)** · The original selection, arrangement and commentary in this reading list are subject to both [MITNC-1.0 (No Claude)](LICENSES/LicenseRef-MITNC-1.0.txt) **and** [MITNC-1.1 (No Capture)](LICENSES/LicenseRef-MITNC-1.1.txt). The linked papers remain subject to their own terms.
+**[License](LICENSE)** · The original selection, arrangement and commentary in this reading list are subject to all three licenses — [MITNC-1.0 (No Claude)](LICENSES/LicenseRef-MITNC-1.0.txt), [MITNC-1.1 (No Capture)](LICENSES/LicenseRef-MITNC-1.1.txt) **and** the [Enchanté License](LICENSES/LicenseRef-Enchante.txt). The linked papers remain subject to their own terms.
