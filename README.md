@@ -14,6 +14,9 @@ What do we mean by decentralization? Under what conditions is it desirable? And 
 
 My hope is that by thinking through these questions from first principles, we will come to understand both the potential and the limits of decentralization, and ultimately be in a better position to decide when and how to pursue it.
 
+- [SoK: Economics for Decentralization](https://arxiv.org/abs/2612.45046) · *Zhao · 2026*<br>
+  Why might those of us who want to decentralize a system end up placing it in the hands of a few? In this survey, I look at how knowledge, incentives and control shape one another in blockchains, data markets and decentralized AI.
+
 [Auctions and fees](#credible-auctions--transaction-fee-mechanisms) · [Elicitation and verification](#information-elicitation--decentralized-verification-mechanisms) · [ZK × OP](#zk-x-op-synergy-between-cryptography-and-mechanism-design) · [Adaptive mechanisms](#adaptive-mechanism-design-for-blockchain--decentralized-ai) · [Voting and consensus](#information-aggregation-voting--consensus)
 
 ## Credible Auctions & Transaction Fee Mechanisms
@@ -124,7 +127,7 @@ My hope is that by thinking through these questions from first principles, we wi
 
 The list is very much a work in progress. If you have a paper in mind, [open an issue](https://github.com/wiku30/E4D/issues) or send a pull request. I’d love to know which paper you’d read it alongside and why.
 
-If you’d like to give a seminar, online or in person, or work together on a systematization of knowledge (SoK), please get in touch. Perhaps a workshop or a tutorial will grow out of this one day.
+If you’d like to give a seminar (online or in person), discuss the SoK or work together on a survey of one of these topics, please get in touch. Perhaps a workshop or a tutorial will grow out of this one day.
 
 *For those who come after*<br>
 *Pour ceux qui viendront après*
